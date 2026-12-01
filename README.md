@@ -110,6 +110,19 @@ projet\_smart\_house/
 
 
 
+## 🔋 Éco-conception
+
+Le projet intègre une démarche d’éco-conception :
+
+- **Alimentation hybride** : panneau solaire 6 V / 2 W + batterie 2000 mAh
+- **Capteurs basse consommation** : BME680 (12 mA), HC-SR04 (50 µA)
+- **Veille intelligente** : caméra et LEDs activées uniquement sur événement
+- **Publication MQTT espacée** : 1 mesure / 5 s (pas de flux continu)
+
+📄 Bilan complet : [`docs/bilan_energetique.md`](docs/bilan_energetique.md)
+
+
+
 \## 👥 Équipe
 
 
